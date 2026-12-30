@@ -6,6 +6,11 @@ Aquí tienes el código del vídeo de Youtube para que puedas descargarlo y prac
 
 [![Youtube](https://img.shields.io/static/v1?label=&message=ver%20en%20youtube&color=FF0000&logo=youtube&logoColor=white&style=for-the-badge)](https://www.youtube.com/watch?v=XGyTnLoGOX0)
 
+## 🌐 Aprende más en eduardofierro.pro
+
+- Lección en vídeo: [Acordeón con HTML, CSS y JavaScript](https://eduardofierro.pro/cursos/componentes-con-html-css-y-javascript/acordeon)
+- Curso gratis: [Componentes con HTML, CSS y JavaScript](https://eduardofierro.pro/cursos/componentes-con-html-css-y-javascript)
+
 ## Tecnologías usadas
 
 ![HTML](https://img.shields.io/static/v1?label=&message=Html&color=orange&logo=html5&logoColor=white&style=for-the-badge)
