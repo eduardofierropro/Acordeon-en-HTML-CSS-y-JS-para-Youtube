@@ -9,6 +9,7 @@ Aquí tienes el código del vídeo de Youtube para que puedas descargarlo y prac
 ## 🌐 Aprende más en eduardofierro.pro
 
 - Lección en vídeo: [Acordeón con HTML, CSS y JavaScript](https://eduardofierro.pro/cursos/componentes-con-html-css-y-javascript/acordeon)
+- Artículo: [Acordeón y pestañas con HTML, CSS y JavaScript paso a paso](https://eduardofierro.pro/blog/acordeon-pestanas-html-css-javascript)
 - Curso gratis: [Componentes con HTML, CSS y JavaScript](https://eduardofierro.pro/cursos/componentes-con-html-css-y-javascript)
 
 ## Tecnologías usadas
